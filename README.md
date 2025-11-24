@@ -1,7 +1,7 @@
 
 
 ````markdown
-# 🪪 ID Document Scanner & Extractor
+# ID Document Scanner & Extractor
 ### A simple, smart way to scan and extract details from Indian ID documents
 
 This project is a Python-based tool that automatically detects what type of ID document you upload — like a PAN card, Aadhaar card, Driving License, or Board Certificate — and extracts important details using OCR.  
